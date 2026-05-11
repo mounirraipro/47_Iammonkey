@@ -1,0 +1,445 @@
+{
+  "name": "I Am Monkey",
+  "domain": "iammonkey.online",
+  "slug": "iammonkey",
+  "genre": "Arcade",
+  "iframeUrl": "/game/index.html",
+  "embedUrl": "https://html5.gamemonetize.co/sxmmi1yt69zpra02p1sxjsfsqqrxo25d/",
+  "embedSource": "GameMonetize - Miniature Monkey Market",
+  "seo": {
+    "title": "Play I Am Monkey Free Online - No Download Browser Game",
+    "description": "Play I Am Monkey free online in your browser. Guide a busy monkey through a bright market, collect bananas, stock counters, and keep customers moving. No download, no account, and easy controls.",
+    "keywords": [
+      "I Am Monkey",
+      "I Am Monkey online",
+      "play I Am Monkey",
+      "I Am Monkey free",
+      "free online game",
+      "browser game",
+      "arcade game"
+    ]
+  },
+  "homepage": {
+    "heroHeadline": "Play I Am Monkey Free Online",
+    "heroSubtitle": "Guide a busy monkey through a bright market, collect bananas, stock counters, and keep customers moving. Start instantly in your browser with no download or account.",
+    "lede": "I Am Monkey is a free browser game where you guide a busy monkey through a bright market, collect bananas, stock counters, and keep customers moving. It is built for quick sessions, clear goals, and smooth play on desktop or mobile.",
+    "stats": [
+      {
+        "value": "3D",
+        "label": "Market Action"
+      },
+      {
+        "value": "1",
+        "label": "Easy Control"
+      },
+      {
+        "value": "0",
+        "label": "Downloads Needed"
+      },
+      {
+        "value": "100%",
+        "label": "Free Play"
+      }
+    ],
+    "about": {
+      "kicker": "About I Am Monkey",
+      "headline": "A simple browser game with a clear reason to keep playing.",
+      "paragraph1": "I Am Monkey keeps the focus on understandable actions and satisfying progress. You do not need to install an app, create an account, or learn a long rulebook before playing.",
+      "paragraph2": "Move the monkey with simple pointer controls, gather items as they become ready, place them on the right counters, and reinvest earnings into new stalls. The result is a casual game that works well for short breaks while still giving you room to improve."
+    },
+    "howToPlay": {
+      "headline": "How to play I Am Monkey",
+      "subheading": "Learn the goal, make your first move, and improve with each round."
+    },
+    "steps": [
+      {
+        "icon": "folder",
+        "title": "Open the Game",
+        "desc": "Go to the Play page and I Am Monkey loads through the local browser wrapper."
+      },
+      {
+        "icon": "eye",
+        "title": "Read the Goal",
+        "desc": "Look at the first screen and identify what the level or round is asking you to do."
+      },
+      {
+        "icon": "target",
+        "title": "Make a Careful Move",
+        "desc": "Use your mouse, touch screen, or keyboard controls depending on the prompt shown in the game."
+      },
+      {
+        "icon": "refresh",
+        "title": "Adjust Your Plan",
+        "desc": "If a move does not work, slow down and try a different order or route."
+      },
+      {
+        "icon": "check-circle",
+        "title": "Finish and Improve",
+        "desc": "Complete the objective, then replay or continue to sharpen your timing and decisions."
+      }
+    ],
+    "categories": [
+      {
+        "name": "Beginner",
+        "icon": "star",
+        "color": "#10b981",
+        "bg": "#d1fae5",
+        "img": "/level-thumbs/category-1.webp"
+      },
+      {
+        "name": "Casual",
+        "icon": "target",
+        "color": "#3b82f6",
+        "bg": "#dbeafe",
+        "img": "/level-thumbs/category-2.webp"
+      },
+      {
+        "name": "Challenge",
+        "icon": "zap",
+        "color": "#f59e0b",
+        "bg": "#fef3c7",
+        "img": "/level-thumbs/category-3.webp"
+      },
+      {
+        "name": "Strategy",
+        "icon": "trophy",
+        "color": "#8b5cf6",
+        "bg": "#ede9fe",
+        "img": "/level-thumbs/category-4.webp"
+      },
+      {
+        "name": "Mastery",
+        "icon": "crown",
+        "color": "#ef4444",
+        "bg": "#fee2e2",
+        "img": "/level-thumbs/category-5.webp"
+      }
+    ],
+    "features": [
+      {
+        "icon": "bolt",
+        "title": "Active Management",
+        "desc": "You are always collecting, stocking, serving, or upgrading, which keeps the pace lively."
+      },
+      {
+        "icon": "bolt",
+        "title": "Clear Goals",
+        "desc": "Each new stall gives you a practical next step without complicated menus."
+      },
+      {
+        "icon": "bolt",
+        "title": "Upgrade Loop",
+        "desc": "Earn coins, unlock products, and make the market more efficient over time."
+      },
+      {
+        "icon": "bolt",
+        "title": "Light Arcade Feel",
+        "desc": "Short actions and visible rewards make the game easy to understand from the first minute."
+      },
+      {
+        "icon": "bolt",
+        "title": "Browser Based",
+        "desc": "Play directly from the site with no app store download or account requirement."
+      },
+      {
+        "icon": "bolt",
+        "title": "Approachable Theme",
+        "desc": "The colorful market setting is friendly, simple, and suitable for casual play."
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is I Am Monkey?",
+        "a": "I Am Monkey is a free online arcade game that runs in your browser."
+      },
+      {
+        "q": "Is I Am Monkey free?",
+        "a": "Yes. I Am Monkey can be played free online without a paid download or required account."
+      },
+      {
+        "q": "Does I Am Monkey work on mobile?",
+        "a": "The site and wrapper are mobile friendly. The external game controls may vary by device."
+      },
+      {
+        "q": "Do I need to install anything?",
+        "a": "No installation is needed. Open the Play page and the game loads in the browser."
+      },
+      {
+        "q": "Is the game safe for casual players?",
+        "a": "The page avoids chat, user uploads, and account collection. Standard ads or external game notices may still appear from the game provider."
+      },
+      {
+        "q": "Where is the external game loaded from?",
+        "a": "The local play route loads the external game source recorded as GameMonetize - Miniature Monkey Market."
+      }
+    ],
+    "cta": {
+      "headline": "Play I Am Monkey now",
+      "subtext": "Open the browser game, learn the first objective, and start playing in seconds."
+    }
+  },
+  "playPage": {
+    "howItWorksSubtitle": "Three simple steps to start playing",
+    "steps": [
+      {
+        "title": "Open I Am Monkey",
+        "desc": "Use the Play page. The local wrapper keeps the site route simple and consistent."
+      },
+      {
+        "title": "Follow the On-Screen Prompt",
+        "desc": "Read the first instruction before making your move."
+      },
+      {
+        "title": "Play and Improve",
+        "desc": "Use each round to refine your timing, order, or strategy."
+      }
+    ]
+  },
+  "faqPage": {
+    "items": [
+      {
+        "q": "Can I play I Am Monkey online for free?",
+        "a": "Yes. The game is available through the browser play page with no required download."
+      },
+      {
+        "q": "What devices are supported?",
+        "a": "Modern desktop and mobile browsers are supported by the site. The external game may perform best on the device type it was designed for."
+      },
+      {
+        "q": "Why does the site use /game/index.html?",
+        "a": "The local wrapper keeps the public play URL stable while the real external game source is stored separately in the content file."
+      },
+      {
+        "q": "Is an account required?",
+        "a": "No account is required by this site to open and play."
+      },
+      {
+        "q": "Can children play it?",
+        "a": "The page is written for general audiences and avoids social features. Parents should still supervise external ads and links as they would on any free game site."
+      },
+      {
+        "q": "What should I do if the game does not load?",
+        "a": "Refresh the page, disable strict iframe blocking for this site, or try a current Chrome, Edge, Firefox, or Safari browser."
+      },
+      {
+        "q": "Is this an official game page?",
+        "a": "This is an independent browser play page that links to a free external game source. It does not claim ownership of third-party game brands."
+      },
+      {
+        "q": "How do I get better?",
+        "a": "Start slowly, watch how the game responds, and repeat short sessions until the controls feel natural."
+      }
+    ]
+  },
+  "howToPlayPage": {
+    "intro": "I Am Monkey is a free browser game where you guide a busy monkey through a bright market, collect bananas, stock counters, and keep customers moving. The rules are easy to start, but better results come from paying attention to timing, order, and the feedback shown on screen.",
+    "steps": [
+      {
+        "title": "Open the Play Page",
+        "desc": "The game loads from the local /game/index.html route, which points to the external playable source."
+      },
+      {
+        "title": "Understand the Objective",
+        "desc": "Take a few seconds to read the first prompt and identify what counts as success."
+      },
+      {
+        "title": "Make Your First Move",
+        "desc": "Use touch, mouse, or keyboard input as shown by the game. Begin slowly until the controls feel clear."
+      }
+    ],
+    "mechanic": {
+      "title": "Core Mechanic",
+      "desc": "Move the monkey with simple pointer controls, gather items as they become ready, place them on the right counters, and reinvest earnings into new stalls."
+    },
+    "difficultyProgression": "Early moments are best used for learning the controls. As you continue, focus on cleaner decisions, fewer wasted moves, and faster recognition of what the game is asking you to do.",
+    "tips": [
+      {
+        "title": "Keep the counters full",
+        "desc": "Empty shelves slow down earnings, so restock before wandering too far."
+      },
+      {
+        "title": "Buy upgrades early",
+        "desc": "Small upgrades reduce repeated walking and make each round smoother."
+      },
+      {
+        "title": "Collect in loops",
+        "desc": "Move through the market in a route instead of crossing the same space repeatedly."
+      },
+      {
+        "title": "Watch customer demand",
+        "desc": "Prioritize products that customers are already waiting for."
+      },
+      {
+        "title": "Expand gradually",
+        "desc": "A balanced market is easier to manage than too many unfinished stalls."
+      }
+    ]
+  },
+  "blog": {
+    "headline": "Guides and Strategy",
+    "subheading": "Helpful articles for playing I Am Monkey with more confidence.",
+    "introParagraph": "These guides explain the basics, common mistakes, and practical ways to enjoy I Am Monkey without needing a download or account.",
+    "posts": [
+      {
+        "slug": "getting-started-with-i-am-monkey",
+        "title": "Getting Started with I Am Monkey",
+        "excerpt": "A simple beginner guide to opening the game, learning the controls, and finishing your first session.",
+        "category": "Guide",
+        "readTime": "5 min read",
+        "date": "2026-01-01",
+        "icon": "Guide",
+        "sections": [
+          {
+            "heading": "What is I Am Monkey?",
+            "paragraphs": [
+              "I Am Monkey is a free browser game focused on quick, understandable play. You can open it from the Play page and begin without creating an account.",
+              "The main goal is to guide a busy monkey through a bright market, collect bananas, stock counters, and keep customers moving, using the controls and prompts shown inside the game window."
+            ]
+          },
+          {
+            "heading": "Your First Session",
+            "paragraphs": [
+              "Start by observing the first screen instead of clicking immediately. Most mistakes happen when players skip the basic prompt.",
+              "Once you understand the goal, make one careful move and watch how the game responds. That feedback teaches you more than guessing quickly."
+            ]
+          },
+          {
+            "heading": "Why It Works Well in a Browser",
+            "paragraphs": [
+              "The game is short-session friendly, so you can play for a few minutes and stop without losing a long setup process.",
+              "Because the site uses a local wrapper, the play route stays consistent while the external source remains recorded in the content file."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "practical-tips-for-i-am-monkey",
+        "title": "Practical Tips for I Am Monkey",
+        "excerpt": "Useful habits that make the game easier, cleaner, and more satisfying.",
+        "category": "Strategy",
+        "readTime": "6 min read",
+        "date": "2026-01-05",
+        "icon": "Strategy",
+        "sections": [
+          {
+            "heading": "Slow Down First",
+            "paragraphs": [
+              "Fast play feels good only after the controls are familiar. In the first few rounds, accuracy matters more than speed.",
+              "A short pause before each action helps you understand the layout and avoid repeating the same mistake."
+            ]
+          },
+          {
+            "heading": "Look for Feedback",
+            "paragraphs": [
+              "Every good browser game gives feedback through movement, sound, score changes, or visual progress. Use those signals to adjust your next action.",
+              "If something fails, treat it as information rather than frustration. Change the order, route, or timing on the next attempt."
+            ]
+          },
+          {
+            "heading": "Build a Repeatable Routine",
+            "paragraphs": [
+              "Try to begin each round the same way: read the objective, scan the screen, then act. This routine makes the game easier to learn.",
+              "Over time, your decisions become faster because you are recognizing patterns instead of reacting randomly."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "is-i-am-monkey-good-for-short-breaks?",
+        "title": "Is I Am Monkey Good for Short Breaks?",
+        "excerpt": "Why lightweight browser games can be useful when played in reasonable sessions.",
+        "category": "Wellbeing",
+        "readTime": "5 min read",
+        "date": "2026-01-10",
+        "icon": "Wellbeing",
+        "sections": [
+          {
+            "heading": "Quick Play Has a Place",
+            "paragraphs": [
+              "A short game session can be a practical reset between tasks when it has clear rules and a natural stopping point.",
+              "I Am Monkey works well for this because it does not require a large download, login process, or long tutorial before play begins."
+            ]
+          },
+          {
+            "heading": "Keep Sessions Intentional",
+            "paragraphs": [
+              "The healthiest way to play is to decide roughly how long you want to spend before you start.",
+              "Stopping after a few rounds keeps the game enjoyable and prevents casual play from turning into distraction."
+            ]
+          },
+          {
+            "heading": "Active Beats Passive",
+            "paragraphs": [
+              "Games that ask you to solve, time, sort, collect, or manage can feel more engaging than passive scrolling.",
+              "The key is balance: play for a focused break, then return to what you were doing."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "common-mistakes-in-i-am-monkey",
+        "title": "Common Mistakes in I Am Monkey",
+        "excerpt": "Small errors that make the game harder than it needs to be, and how to avoid them.",
+        "category": "Guide",
+        "readTime": "7 min read",
+        "date": "2026-01-15",
+        "icon": "Guide",
+        "sections": [
+          {
+            "heading": "Clicking Before Reading",
+            "paragraphs": [
+              "Many players lose time because they start pressing buttons before they know the objective.",
+              "Read the first prompt and identify the goal. That small habit prevents most early confusion."
+            ]
+          },
+          {
+            "heading": "Ignoring the Pattern",
+            "paragraphs": [
+              "Levels and rounds usually repeat certain ideas. When you notice a pattern, use it instead of treating every moment as brand new.",
+              "This is especially useful in games built around order, collection, timing, or route planning."
+            ]
+          },
+          {
+            "heading": "Trying to Force Speed",
+            "paragraphs": [
+              "Speed is a result of familiarity. If you force it too early, you usually create extra mistakes.",
+              "Focus on clean decisions first. Faster play will come naturally after a few sessions."
+            ]
+          }
+        ]
+      },
+      {
+        "slug": "parent-guide-to-i-am-monkey",
+        "title": "Parent Guide to I Am Monkey",
+        "excerpt": "What parents should know about the game page, browser play, and reasonable supervision.",
+        "category": "Family",
+        "readTime": "6 min read",
+        "date": "2026-01-20",
+        "icon": "Family",
+        "sections": [
+          {
+            "heading": "Simple Access",
+            "paragraphs": [
+              "I Am Monkey can be opened in a browser without an account on this site. That keeps access simple and avoids collecting login details here.",
+              "The playable game itself is supplied by an external source, so parents should supervise ads and any outgoing links as they would with other free online games."
+            ]
+          },
+          {
+            "heading": "Set Clear Limits",
+            "paragraphs": [
+              "Before play begins, agree on a time limit or a number of rounds. Clear boundaries make casual games easier to enjoy responsibly.",
+              "Short sessions are usually enough for children to learn the controls and enjoy the challenge without overdoing screen time."
+            ]
+          },
+          {
+            "heading": "Play Together First",
+            "paragraphs": [
+              "For younger players, it helps to play the first round together. You can explain the objective, controls, and when to stop.",
+              "This also gives you a chance to check whether the game feels appropriate for your household."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
