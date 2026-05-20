@@ -310,4 +310,25 @@ export const articleMeta: Record<string, ArticleMeta> = {
         category: 'Guides',
         readTime: '7 min read',
     },
+
+    'i-am-monkey-market-strategy-guide': {
+        slug: 'i-am-monkey-market-strategy-guide',
+        title: 'I Am Monkey Market Strategy Guide: Build a Smoother Banana Business',
+        description: 'A practical I Am Monkey guide covering collection routes, stocking priorities, upgrades, customer flow, and efficient market expansion.',
+        datePublished: '2026-05-20',
+        dateModified: '2026-05-20',
+        keywords: ['I Am Monkey strategy', 'I Am Monkey tips', 'monkey market game', 'banana market game', 'browser arcade guide'],
+        category: 'Strategy',
+        readTime: '8 min read',
+    },
+    'why-i-am-monkey-is-fun-for-short-sessions': {
+        slug: 'why-i-am-monkey-is-fun-for-short-sessions',
+        title: 'Why I Am Monkey Is Fun for Short Sessions',
+        description: 'A friendly look at why I Am Monkey works as a quick browser game, including simple goals, visible progress, active management, and family play notes.',
+        datePublished: '2026-05-20',
+        dateModified: '2026-05-20',
+        keywords: ['I Am Monkey browser game', 'short session games', 'casual management game', 'I Am Monkey online', 'free arcade game'],
+        category: 'Guide',
+        readTime: '8 min read',
+    },
 };
